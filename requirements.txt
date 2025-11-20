@@ -1,0 +1,7 @@
+streamlit
+opencv-python-headless
+scenedetect
+pandas
+xlsxwriter
+openai
+openpyxl
